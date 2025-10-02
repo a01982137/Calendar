@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="https://kit.fontawesome.com/03b9fd51f1.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" type="text/css" href="q32.css">
+    </head>
+    <body>
+        <div class="image">
+            <image src="spiritblossomvayne.jpg" height="500px"/>
+        </div>
+        <div
+            height="500px">
+            <!-- <div class="mainHeader"> -->
+            <h1 id="head">sssssssssss</h1>
+            <!-- </div> -->
+            <div id="details"></div>
+            <div class="button">
+                <button class="button">Buy Now</button>
+            </div>
+            <div class="links">
+                <a href="https://www.amazon.ca/">find on amazon</a>
+                <div class="ebay">
+                <a href="https://www.ebay.ca/">find on ebay</a>
+            </div>
+            </div>
+            <br/>
+            <br/>
+            <div class="bottom">
+                <span id="d"></span>
+            </div>
+        </div>
+    </body>
+</html>
+<script>
+    var info = {
+        header: "SPIRIT BLOSSOM VAYNE ICON",
+        compare: "compare",
+        regPrice: 20,
+        itemId: "item id 102938844",
+        dealDate: "Deal Date 02/01/2020",
+        money: "$",
+        desc: "description",
+        discount: 0.5,
+        calcProductPrice: function (regPrice, discount) {
+            return regPrice * (1-discount);
+        }
+    };
+    // Display some data from the object:
+    document.getElementById("head").innerHTML = info["header"]
+    document.getElementById("details").innerHTML = info["itemId"] + "<br/>" + info["money"] + info.calcProductPrice(info["regPrice"], info["discount"]) + " " + "<s>" + info["compare"] + " " + info["money"] + info["regPrice"] + "</s>" + " " + info["dealDate"];
+    document.getElementById("d").innerHTML = info["desc"]
+</script>
