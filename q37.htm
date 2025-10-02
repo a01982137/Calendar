@@ -1,0 +1,26 @@
+<script>
+    try {
+        var fruit = ["lemon", "Lemon Orange", "apple", "pear"];
+        function searchResultByKeyword(array, keyword) {
+            var obj = {
+                keyword,
+                dateTime: new Date(),
+                items: []
+
+            }
+            // alert("before for");
+            for (var i = 0; i < array.length; i++) {
+
+                if ((array[i].toLowerCase()).includes(keyword.toLowerCase())) { // alert("inside if");
+                    obj.items.push(array[i]);
+                }
+            }
+            return obj
+        }
+        //var obj = searchResultByKeyword(fruit, "lemon");
+        var obj = searchResultByKeyword(fruit, "banana");
+        alert(obj.items + obj.dateTime);
+    } catch (err) {
+        alert(err);
+    }
+</script>

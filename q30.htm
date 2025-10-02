@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="https://kit.fontawesome.com/03b9fd51f1.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div id="month">Month
+            <input id="input" type="text" value="1">
+            <button type="submit"  onclick="switchm()">
+                Generate Calender
+            </button>
+            <p>
+                <div id="container"></div>
+                <!-- <table id="table">
+                </table>
+                
+                            </p> -->
+            </p>
+        </div>
+        <br/>
+        <div id="msg"></div>
+    </body>
+</html>
+<script>
+    // var table = document.createElement('table'), tr, td, i;
+    // for (i = 0; i < 31; i++) {
+    //     if (i % 7 == 0) {
+    //         tr = table.appendChild(document.createElement('tr'));
+    //     }
+    //     td = tr.appendChild(document.createElement('td'));
+    //     td.innerHTML = i + 1;
+    // }
+    // document.getElementById('container').appendChild(table);
+    function myFunction() {
+
+        var txt = "";
+        var value = document.getElementById("input").value
+        if (value > 12) {
+
+            alert("length must be 10")
+            txt = "Value too small";
+            document.getElementById("msg").innerHTML = txt;
+
+        }
+    }
+    function switchm() {
+        
+        var month = document.getElementById("input").value;
+        switch (month) {
+            case "1":
+
+                var table = document.createElement('table'),
+                    tr,
+                    td,
+                    i;
+                for (i = 0; i < 31; i++) {
+                    if (i % 7 == 0) {
+                        tr = table.appendChild(document.createElement('tr'));
+                    }
+                    td = tr.appendChild(document.createElement('td'));
+                    td.innerHTML = i + 1;
+                }
+                document.getElementById('container').appendChild(table);
+
+                break;
+            case "2":
+                var table = document.createElement('table'),
+                    tr,
+                    td,
+                    i;
+                for (i = 0; i < 28; i++) {
+                    if (i % 7 == 0) {
+                        tr = table.appendChild(document.createElement('tr'));
+                    }
+                    td = tr.appendChild(document.createElement('td'));
+                    td.innerHTML = i + 1;
+                }
+                document.getElementById('container').appendChild(table);
+                break;
+            case 3:
+                var table = document.createElement('table'),
+                    tr,
+                    td,
+                    i;
+                for (i = 0; i < 28; i++) {
+                    if (i % 7 == 0) {
+                        tr = table.appendChild(document.createElement('tr'));
+                    }
+                    td = tr.appendChild(document.createElement('td'));
+                    td.innerHTML = i + 1;
+                }
+                document.getElementById('container').appendChild(table);
+                break;
+            default:
+                var table = document.createElement('table'),
+                    tr,
+                    td,
+                    i;
+                for (i = 0; i < 31; i++) {
+                    if (i % 7 == 0) {
+                        tr = table.appendChild(document.createElement('tr'));
+                    }
+                    td = tr.appendChild(document.createElement('td'));
+                    td.innerHTML = i + 1;
+                }
+                document.getElementById('container').appendChild(table);
+        }
+        document.getElementById("container").innerHTML = text;
+    }
+</script>
